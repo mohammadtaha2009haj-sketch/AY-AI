@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#04060a" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="AY AI — a calm, unified workspace for conversations, images, documents, and knowledge."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <title>AY AI</title>
+    <script src="/ay-adapter.js"></script>
+    <script src="/theme.js"></script>
+    <style>
+      html, body, #root { min-height: 100%; }
+      html { background: #04060a; }
+      html[data-theme="light"] { background: #f1f5fa; }
+      body { margin: 0; }
+      #boot {
+        position: fixed; inset: 0; display: grid; place-items: center;
+        background: #04060a; color: #eef4fb; font-family: system-ui, sans-serif;
+      }
+      html[data-theme="light"] #boot { background: #f1f5fa; color: #0b1728; }
+      #boot .boot-mark {
+        width: 54px; height: 54px; animation: boot-pulse 1.8s ease-in-out infinite;
+      }
+      #boot .boot-word {
+        margin-top: 14px; font-size: 18px; letter-spacing: .18em; font-weight: 500;
+      }
+      @keyframes boot-pulse {
+        0%, 100% { opacity: .55; transform: translateY(0); }
+        50% { opacity: 1; transform: translateY(-3px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #boot .boot-mark { animation: none; }
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-BAypUKfo.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-DoFEfyfF.js">
+    <link rel="modulepreload" crossorigin href="/assets/motion-DPClfFT7.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Cz86MSiC.css">
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot" aria-label="AY AI loading">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <svg class="boot-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="boot-g" x1="4" y1="28" x2="28" y2="4">
+                <stop stop-color="#7ce8f2" />
+                <stop offset="1" stop-color="#b9a6ff" />
+              </linearGradient>
+            </defs>
+            <path d="M5.5 26.5 16 4.5l10.5 22M10 18.5h12" stroke="url(#boot-g)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="25.7" cy="6.2" r="1.8" fill="#7ce8f2" />
+          </svg>
+          <div class="boot-word">AY AI</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
