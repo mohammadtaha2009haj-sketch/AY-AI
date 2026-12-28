@@ -1,0 +1,9 @@
+AY AI targeted patch: Knowledge Storage + Show Credits
+
+Changed files (3):
+- src/index.ts: authenticated GET /api/knowledge/storage computes per-user logical bytes from knowledge_documents and knowledge_chunks (including embedding_json), plus document/chunk counts. It does not claim whole-D1 physical disk usage or invent a storage capacity.
+- public/assets/DashboardPage-29YIm_Oz-r2.js: Home dashboard now displays the real per-user logical Knowledge Storage bytes and document/chunk counts from the endpoint. If the endpoint fails, it displays unavailable rather than a fabricated value.
+- public/ay-adapter.js: changes the floating quota control into a “نمایش اعتبار” / “Show credits” button and moves it to the upper header area; the details panel remains hidden until clicked.
+
+No database migration is required. No other application features were intentionally changed.
+This ZIP is a patch against AY-AI-FINAL-PATCH-v2.zip / current main contents as supplied in the conversation. Build and live browser verification are still required before deployment.
