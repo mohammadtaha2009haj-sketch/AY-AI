@@ -1,0 +1,26 @@
+.chat-composer{border:1px solid rgba(96,165,250,.28);border-radius:26px;background:linear-gradient(160deg,rgba(20,32,62,.82),rgba(8,14,30,.9));box-shadow:0 18px 50px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(18px);transition:border-color .3s,box-shadow .3s}
+.chat-composer:focus-within{border-color:rgba(103,232,249,.65);box-shadow:0 18px 55px rgba(37,99,235,.28),0 0 0 3px rgba(96,165,250,.12)}
+.chat-input-row{display:flex;align-items:flex-end;gap:8px}
+.chat-input-row .chat-textarea{flex:1;min-width:0;background:transparent;border:0}
+.ay-plus-wrap{position:relative;flex:none}
+.ay-plus,.chat-input-row .chat-send-btn{width:44px;height:44px;min-width:44px;padding:0;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.ay-plus{border:1px solid rgba(148,180,255,.35);background:rgba(96,165,250,.12);color:inherit;transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.is-open .ay-plus{transform:rotate(135deg);box-shadow:0 0 22px rgba(103,232,249,.45)}
+.chat-input-row .chat-send-btn:not(.chat-stop-btn){border:0;color:#fff;background:linear-gradient(135deg,#22d3ee,#3b82f6 55%,#8b5cf6);box-shadow:0 8px 22px rgba(59,130,246,.45);transition:transform .25s,box-shadow .25s,opacity .25s}
+.chat-input-row .chat-send-btn:not(:disabled):hover{transform:translateY(-2px) scale(1.05)}
+.chat-input-row .chat-send-btn:disabled{opacity:.45;box-shadow:none}
+.chat-input-row .chat-stop-btn span{display:none}
+.ay-menu{position:absolute;bottom:calc(100% + 12px);left:0;z-index:40;width:170px;padding:6px;border-radius:18px;border:1px solid rgba(148,180,255,.3);background:rgba(9,16,34,.96);color:#e8f1ff;box-shadow:0 20px 45px rgba(0,0,0,.45);transform-origin:bottom left;opacity:0;visibility:hidden;transform:translateY(12px) scale(.82);transition:.32s cubic-bezier(.34,1.4,.64,1)}
+.is-open .ay-menu{opacity:1;visibility:visible;transform:none}
+.ay-menu button{display:flex;width:100%;gap:10px;align-items:center;padding:11px 12px;border:0;border-radius:12px;background:none;color:inherit;font:inherit;cursor:pointer}
+.ay-menu button:hover{background:linear-gradient(90deg,rgba(34,211,238,.18),rgba(139,92,246,.18))}
+.ay-menu i{font-style:normal}
+.chat-composer-foot .chat-model-chip{display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border-radius:999px;border:1px solid rgba(148,180,255,.32);background:linear-gradient(135deg,rgba(59,130,246,.16),rgba(139,92,246,.14));box-shadow:inset 0 1px 0 rgba(255,255,255,.08);font-weight:600;transition:transform .25s,border-color .25s}
+.chat-composer-foot .chat-model-chip:hover{transform:translateY(-1px);border-color:#67e8f9}
+.ay-fly{position:fixed;z-index:200;pointer-events:none;padding:10px 16px;border-radius:18px;color:#fff;background:linear-gradient(135deg,#2563eb,#7c3aed);box-shadow:0 14px 40px rgba(59,130,246,.5);white-space:pre-wrap;overflow:hidden;max-height:120px}
+.ay-dialog{width:min(520px,calc(100vw - 24px));border-radius:20px;border:1px solid rgba(148,180,255,.3);background:#0b142b;color:#e8f1ff;padding:18px}
+.ay-dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
+.ay-dialog input,.ay-dialog textarea{box-sizing:border-box;width:100%;margin-top:10px;padding:10px 12px;border-radius:12px;border:1px solid rgba(148,180,255,.3);background:rgba(255,255,255,.05);color:inherit;font:inherit}
+.ay-dialog menu{display:flex;gap:8px;justify-content:flex-end;padding:0}
+.ay-dialog button{padding:9px 18px;border-radius:12px;border:1px solid rgba(148,180,255,.3);background:rgba(59,130,246,.25);color:inherit;font:inherit;cursor:pointer}
+:root[data-theme="light"] .chat-composer{background:linear-gradient(160deg,#fff,#eef4ff);box-shadow:0 14px 40px rgba(30,64,175,.14)}
