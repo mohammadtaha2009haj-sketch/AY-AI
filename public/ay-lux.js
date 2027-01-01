@@ -61,3 +61,19 @@ window.AY_addText=(col,done)=>{
   document.body.append(d);d.showModal();
 };
 })();
+
+
+
+
+
+// Keep chat height synced with visual viewport (fixes keyboard jump & scroll)
+(function fixChatViewport(){
+  const set = () => {
+    const h = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    document.documentElement.style.setProperty('--vvh', h + 'px');
+  };
+  set();
+  window.visualViewport?.addEventListener('resize', set);
+  window.visualViewport?.addEventListener('scroll', set);
+  window.addEventListener('orientationchange', set);
+})();
