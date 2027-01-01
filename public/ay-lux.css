@@ -40,7 +40,10 @@
 .code-block.is-text pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:13.5px;text-align:start}
 .code-block.is-text code{display:block;direction:inherit;unicode-bidi:plaintext;text-align:start}
 
-
+/* حذف آیکون و بنر اطلاع‌رسانی بالای چت */
+.chat-banner {
+  display: none !important;
+}
 
 /* Fix chat page height + keyboard on mobile */
 .chat-page {
