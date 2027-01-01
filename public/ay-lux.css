@@ -39,3 +39,24 @@
 .chat-bubble .markdown-body h3{font-size:1.18em;font-weight:650}
 .code-block.is-text pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:13.5px;text-align:start}
 .code-block.is-text code{display:block;direction:inherit;unicode-bidi:plaintext;text-align:start}
+
+
+
+/* Fix chat page height + keyboard on mobile */
+.chat-page {
+  height: calc(var(--vvh, 100dvh) - var(--topbar-h)) !important;
+  max-height: calc(var(--vvh, 100dvh) - var(--topbar-h));
+  overflow: hidden;
+}
+
+.chat-composer-wrap {
+  position: sticky;
+  bottom: 0;
+  z-index: 15;
+  flex: none;
+}
+
+body:has(.chat-page) {
+  overflow: hidden;
+  height: 100%;
+}
